@@ -4,7 +4,8 @@
   "description": "A simple Node.js project from my web dev course (Node.js lesson) that prints a message to the console.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "watch": "node --watch index.js"
   },
   "keywords": [],
   "author": "Emanuele Favero <emafaux89@gmail.com> (https://emanuelefavero.com/)",
