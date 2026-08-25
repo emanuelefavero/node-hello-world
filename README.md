@@ -4,6 +4,15 @@ A simple Node.js project from my web dev course (Node.js lesson) that prints a m
 
 > This lesson was to learn how to setup a Node.js project and run it in the terminal.
 
+## Exercise
+
+- Initialize a new Node.js project with `npm init`
+- Create an `index.js` file that prints "Hello World" to the console
+- Add a "start" script in `package.json` to run the application with `npm run start`
+- Add a "watch" script in `package.json` to run the application in watch mode with `npm run watch`, allowing for real-time updates without restarting the server.
+- Run the application with `npm start`
+- Change the code to print "Hello Boolean" and observe the changes in the terminal without restarting the server.
+
 ## Run locally
 
 - Clone the repo `https://github.com/emanuelefavero/node-hello-world.git`
