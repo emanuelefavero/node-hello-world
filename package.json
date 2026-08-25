@@ -10,5 +10,5 @@
   "keywords": [],
   "author": "Emanuele Favero <emafaux89@gmail.com> (https://emanuelefavero.com/)",
   "license": "MIT",
-  "type": "commonjs"
+  "type": "module"
 }
