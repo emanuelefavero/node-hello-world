@@ -4,6 +4,8 @@ A simple Node.js project from my web dev course (Node.js lesson) that prints a m
 
 > This lesson was to learn how to setup a Node.js project and run it in the terminal.
 
+<img src="logo.svg" alt="Node.js logo" width="100">
+
 ## Exercise
 
 - Initialize a new Node.js project with `npm init`
